@@ -1,4 +1,7 @@
+
 streamlit>=1.50
-pandas
+pandas>=2.0
 numpy
-plotly
+plotly>=5.20
+joblib>=1.3
+scikit-learn>=1.3
